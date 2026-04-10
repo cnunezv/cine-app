@@ -1,0 +1,92 @@
+/* === CineApp - Estilos principales === */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #0a0a1a; color: #e0e0e0; }
+
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+
+/* Header */
+.header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); padding: 1rem 2rem; border-bottom: 2px solid #e94560; }
+.header-content { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+.logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; color: #fff; }
+.logo h1 { font-size: 1.5rem; color: #e94560; }
+.logo-icon { font-size: 2rem; }
+.nav { display: flex; gap: 1.5rem; }
+.nav a { color: #b0b0b0; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+.nav a:hover { color: #e94560; }
+
+/* Main */
+.main-content { flex: 1; max-width: 1200px; margin: 0 auto; padding: 2rem; width: 100%; }
+
+/* Cards grid */
+.peliculas-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 1.5rem; margin-top: 1rem; }
+
+/* Película card */
+.pelicula-card { background: #16213e; border-radius: 12px; overflow: hidden; display: flex; transition: transform 0.3s; border: 1px solid #1a1a3e; }
+.pelicula-card:hover { transform: translateY(-4px); border-color: #e94560; }
+.pelicula-poster { width: 120px; min-height: 180px; background: linear-gradient(135deg, #1a1a2e, #e94560); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.poster-placeholder { font-size: 3rem; }
+.pelicula-info { padding: 1rem; flex: 1; }
+.pelicula-info a { text-decoration: none; }
+.pelicula-titulo { color: #fff; font-size: 1.1rem; margin-bottom: 0.5rem; }
+.pelicula-titulo:hover { color: #e94560; }
+.pelicula-meta { display: flex; gap: 0.8rem; font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.clasificacion { background: #e94560; color: #fff; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; }
+.pelicula-generos { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.5rem; }
+.genero-tag { background: #1a1a3e; color: #b0b0b0; padding: 2px 8px; border-radius: 12px; font-size: 0.75rem; }
+.pelicula-funciones { font-size: 0.85rem; margin-top: 0.5rem; }
+.horarios { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.3rem; }
+.horario { background: #0f3460; padding: 3px 8px; border-radius: 6px; font-size: 0.8rem; }
+
+/* Búsqueda */
+.busqueda-form { margin-bottom: 1.5rem; }
+.form-row { display: flex; gap: 1rem; flex-wrap: wrap; }
+.input-busqueda { flex: 1; min-width: 200px; padding: 0.75rem 1rem; border: 1px solid #333; border-radius: 8px; background: #16213e; color: #fff; font-size: 1rem; }
+.select-genero { padding: 0.75rem 1rem; border: 1px solid #333; border-radius: 8px; background: #16213e; color: #fff; }
+.btn-buscar { padding: 0.75rem 2rem; background: #e94560; color: #fff; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+.btn-buscar:hover { background: #c73650; }
+
+/* Detalle */
+.detalle-page { max-width: 900px; }
+.btn-volver { color: #e94560; text-decoration: none; display: inline-block; margin-bottom: 1rem; }
+.detalle-header { display: flex; gap: 2rem; margin-bottom: 2rem; }
+.detalle-poster { width: 200px; min-height: 300px; background: linear-gradient(135deg, #1a1a2e, #e94560); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.poster-placeholder-lg { font-size: 5rem; }
+.detalle-info h2 { font-size: 1.8rem; color: #fff; margin-bottom: 0.5rem; }
+.titulo-original { color: #888; font-style: italic; margin-bottom: 0.5rem; }
+.detalle-meta { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0.5rem 0; font-size: 0.9rem; color: #aaa; }
+.resumen { margin-top: 1rem; line-height: 1.6; color: #ccc; }
+.seccion { margin: 2rem 0; padding-top: 1.5rem; border-top: 1px solid #1a1a3e; }
+.seccion h3 { color: #fff; margin-bottom: 1rem; }
+.elenco-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+.actor-card { background: #16213e; padding: 1rem; border-radius: 8px; }
+.actor-card strong { display: block; color: #fff; }
+.actor-card span { font-size: 0.85rem; color: #888; }
+.funciones-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.funcion-item { display: flex; gap: 1rem; padding: 0.75rem 1rem; background: #16213e; border-radius: 8px; align-items: center; }
+.funcion-dia { font-weight: bold; color: #e94560; min-width: 80px; }
+.funcion-hora { background: #0f3460; padding: 3px 8px; border-radius: 6px; }
+
+/* Opiniones */
+.opiniones-list { display: flex; flex-direction: column; gap: 1rem; }
+.opinion-card { background: #16213e; padding: 1rem; border-radius: 8px; border-left: 3px solid #e94560; }
+.opinion-header { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem; }
+.opinion-calificacion { margin-left: auto; font-weight: bold; }
+.opinion-comentario { color: #ccc; line-height: 1.5; }
+.opinion-fecha { font-size: 0.8rem; color: #666; margin-top: 0.5rem; display: block; }
+
+/* Promociones */
+.promociones-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+.promo-card { background: #16213e; border-radius: 12px; padding: 1.5rem; border: 1px solid #1a1a3e; position: relative; }
+.promo-descuento { background: #e94560; color: #fff; font-weight: bold; font-size: 1.2rem; padding: 0.3rem 1rem; border-radius: 20px; display: inline-block; margin-bottom: 0.5rem; }
+.promo-card h3 { color: #fff; margin-bottom: 0.5rem; }
+.promo-cine { color: #aaa; margin: 0.5rem 0; }
+.promo-condiciones { font-size: 0.85rem; color: #888; margin-top: 0.5rem; font-style: italic; }
+
+/* Utils */
+.loading { text-align: center; padding: 3rem; color: #888; }
+.error { text-align: center; padding: 2rem; color: #e94560; }
+.sin-resultados { text-align: center; padding: 2rem; color: #888; }
+.fecha-hoy { color: #888; margin-bottom: 1rem; text-transform: capitalize; }
+
+/* Footer */
+.footer { text-align: center; padding: 1.5rem; color: #555; border-top: 1px solid #1a1a3e; font-size: 0.85rem; }
